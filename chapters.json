@@ -1,0 +1,72 @@
+[
+  {
+    "file": "docs/start.md",
+    "title": "Start here",
+    "part": "Orientation"
+  },
+  {
+    "file": "docs/01.md",
+    "title": "1. What a decision procedure promises",
+    "part": "Foundations"
+  },
+  {
+    "file": "docs/02.md",
+    "title": "2. Boolean search and decision diagrams",
+    "part": "Foundations"
+  },
+  {
+    "file": "docs/03.md",
+    "title": "3. Equality and opaque functions",
+    "part": "Individual theories"
+  },
+  {
+    "file": "docs/04.md",
+    "title": "4. Deciding equality constraints",
+    "part": "Individual theories"
+  },
+  {
+    "file": "docs/05.md",
+    "title": "5. Deciding linear arithmetic",
+    "part": "Individual theories"
+  },
+  {
+    "file": "docs/06.md",
+    "title": "6. Reasoning in fixed-width words",
+    "part": "Individual theories"
+  },
+  {
+    "file": "docs/07.md",
+    "title": "7. Arrays as immutable versions",
+    "part": "Individual theories"
+  },
+  {
+    "file": "docs/08.md",
+    "title": "8. Logical models of object references",
+    "part": "Individual theories"
+  },
+  {
+    "file": "docs/09.md",
+    "title": "9. Reasoning about all or some values",
+    "part": "Advanced procedures"
+  },
+  {
+    "file": "docs/10.md",
+    "title": "10. Coordinating solvers across theories",
+    "part": "Advanced procedures"
+  },
+  {
+    "file": "docs/11.md",
+    "title": "11. Connecting propositional search to theory reasoning",
+    "part": "Advanced procedures"
+  },
+  {
+    "file": "docs/app-a.md",
+    "title": "Appendix A. Exchanging solver inputs",
+    "part": "Appendices"
+  },
+  {
+    "file": "docs/app-b.md",
+    "title": "Appendix B. Building a small reasoning toolkit",
+    "part": "Appendices"
+  }
+]
